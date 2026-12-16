@@ -9,8 +9,8 @@ EditorBuildSettings:
     path: Assets/Scenes/StartScene.unity
     guid: 33c1cd1fed72459499abc686f10d5917
   - enabled: 1
-    path: Assets/Scenes/PlayScence.unity
-    guid: 6429582f723c6aa4f8f2e47f422ee2aa
+    path: Assets/ww.unity
+    guid: 77d76feeb15a49d459590a673d962168
   - enabled: 1
     path: Assets/Scenes/EndScene.unity
     guid: d515d51b2a8e7f04b915d247a69db445

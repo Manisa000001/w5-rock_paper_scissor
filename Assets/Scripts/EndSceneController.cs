@@ -4,12 +4,13 @@ using UnityEngine.UI;
 
 public class EndSceneController : MonoBehaviour
 {
+    [SerializeField] private Text winnerText;
+
     void Start()
     {
-        Text winnerText = GameObject.Find("TxtWinner")?.GetComponent<Text>();
         if (winnerText == null)
         {
-            Debug.LogError("EndScene is missing a Text object named TxtWinner.");
+            Debug.LogError("Assign the winner Text in the Inspector.");
             return;
         }
 
@@ -26,6 +27,7 @@ public class EndSceneController : MonoBehaviour
 
     public void PlayAgain()
     {
+        GameController.LastWinner = null;
         SceneManager.LoadScene("ww");
     }
 
